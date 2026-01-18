@@ -1,0 +1,3 @@
+Name: Md Ahad Ali, Roll: 1, Course: Mathematics
+Name: Md Ahad Ali, Roll: 1, Course: Computer Science
+Name: Md Samad Ali, Roll: 2, Course: Mathematics
